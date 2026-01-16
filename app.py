@@ -4,7 +4,8 @@ garazas = Garazas()
 
 if __name__ == "__main__":
     auto = Garazas()
-
+    
+#pakeitimas patikrinti Git
 while True:
     veiksmas = int(input("1 - ivesti auto, 2 - ivesti elektro, 3 - perziureti, 4 - iseiti :"))
 
